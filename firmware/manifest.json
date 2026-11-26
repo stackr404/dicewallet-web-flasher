@@ -1,0 +1,24 @@
+{
+  "chip": "ESP32",
+  "minFlashMB": 4,
+  "versions": [
+    {
+      "version": "0.2.0",
+      "path": "firmware/v0.2.0/",
+      "released": "2026-11-26",
+      "notes": "https://github.com/stackr404/DiceWallet/releases/tag/v0.2.0",
+      "secure": {
+        "minChipRevision": 3,
+        "files": [
+          { "role": "bootloader", "file": "dicewallet-0.2.0-secure-bootloader.bin", "offset": 4096 },
+          { "role": "partitions", "file": "dicewallet-0.2.0-secure-partitions.bin", "offset": 53248 },
+          { "role": "app", "file": "dicewallet-0.2.0-secure-app.bin", "offset": 131072 }
+        ]
+      },
+      "unsigned": {
+        "full": { "file": "dicewallet-0.2.0-unsigned-full.bin", "offset": 0 },
+        "app": { "file": "dicewallet-0.2.0-unsigned-app.bin", "offset": 65536 }
+      }
+    }
+  ]
+}

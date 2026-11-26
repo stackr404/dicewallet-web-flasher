@@ -1,0 +1,6 @@
+45a368a555718bceda7a1763ff5ab22f50ed8d5268b79e78421e52b7570d8363  dicewallet-0.2.0-secure-app.bin
+390a2d9087ef7da905657656dd24c7dd1b24f88d27e753961c89284374197aed  dicewallet-0.2.0-secure-bootloader.bin
+0a4c88f16af29751abb716c5549d35985d977fe5be851ea4d8133d4f93ad5a7c  dicewallet-0.2.0-secure-partitions.bin
+f34e958d82ee22edd0f7a79988ddea23ffbdccaee93fc9799031190a1244b4bb  dicewallet-0.2.0-unsigned-app.bin
+75663786b1e59051757310d875c875e53f409923872b8e8e2dec877d5f6ea243  dicewallet-0.2.0-unsigned-full.bin
+79c0f81466f6b9ad0268db99330680b99ec2ee0e9598da69c358fe1f0d5bfb86  dicewallet-secure-boot.pub.pem
